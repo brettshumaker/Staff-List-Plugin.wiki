@@ -1,4 +1,6 @@
-# 08.17.15: hangout: Brett, Josiah, Randy
+# 08.17.15
+
+- hangout: Brett, Josiah, Randy
 
 ### Community Plugin
 - https://github.com/brettshumaker/Staff-List-Plugin/
