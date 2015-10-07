@@ -10,9 +10,11 @@
 - https://guides.github.com/introduction/flow/ (official)
 - http://scottchacon.com/2011/08/31/github-flow.html (blog post)
 
-### Community conversation
+### Project management
 - use github issues system to the project management part of the project
 - tags, issues and milestones
+- https://www.zenhub.io/
+- https://github.com/waffleio/waffle.io/wiki/Recommended-Workflow-Using-Pull-Requests-&-Automatic-Work-Tracking
 
 ### Current Tasks
 - Brett break apart the plugin at a high level into grouping for a re-write
@@ -25,6 +27,8 @@
 - Find a day for the hangout (randy)
 
 ### Goals
+- re-write the plugin from the boilter-plate above
+- Nashville collaboration
 - unit testing
 
 ### Thought seeds
