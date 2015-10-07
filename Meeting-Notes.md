@@ -9,6 +9,7 @@
 ### Dev process
 - https://guides.github.com/introduction/flow/ (official)
 - http://scottchacon.com/2011/08/31/github-flow.html (blog post)
+- https://guides.github.com/activities/contributing-to-open-source/
 
 ### Project management
 - use github issues system to the project management part of the project
