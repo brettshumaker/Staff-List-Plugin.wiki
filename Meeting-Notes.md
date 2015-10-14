@@ -1,4 +1,23 @@
-# 08.17.15
+# 10.13.15
+
+- hangout: Brett, Josiah, Randy
+
+### General notes
+- Update core boilerplate with current functionality
+- Do a quick transition don't get crazy refactoring yet, that will happen later
+- The goal of this first pass is to translate to the new code format and get it running
+- Create issues from each section from the Initial-Plugin-Structure wiki page
+- https://github.com/brettshumaker/Staff-List-Plugin/wiki/Initial-Plugin-Structure
+- Use issue tracker to assign sections to ourselves
+- Using dev-master as root branch
+- Use the issue number in your branch and git-hub will recognize that when merging
+
+### Tasks
+- Create issues for each section within the [Initial Plugin Structure](https://github.com/brettshumaker/Staff-List-Plugin/wiki/Initial-Plugin-Structure) page
+- Assign yourself one area to translate and assign the yourself the issue
+- Use [GitHub Flow](https://guides.github.com/introduction/flow/) for branching
+
+# 10.06.15
 
 - hangout: Brett, Josiah, Randy
 
