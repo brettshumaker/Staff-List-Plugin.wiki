@@ -30,5 +30,4 @@ Most users who responded only have the plugin on one site.
 
 - External CSS file support
 - Convert Staff names from a single input field into First, Middle, Last, Suffix
-  - This doesn't have to be an automatic thing that we make the plugin do. It could be that the plugin looks to see if any Staff Members have an "advanced" name and then provide the user with a button to click that would run a script to convert the names. Of course including all the disclaimers about how they need to go back and re-check the name data afterwards to ensure that it is correct.
--
+    - This doesn't have to be an automatic thing that we make the plugin do. It could be that the plugin looks to see if any Staff Members have an "advanced" name and then provide the user with a button to click that would run a script to convert the names. Of course including all the disclaimers about how they need to go back and re-check the name data afterwards to ensure that it is correct.
