@@ -20,9 +20,9 @@ Here are the results of the survey posted on my site so far (10 entries)
 
 Most users who responded only have the plugin on one site.
 
-5 users classified themselves as an "Implementer"
-3 users classified themselves as a "Developer"
-2 users classified themselves as a "Power User"
+- 5 users classified themselves as an "Implementer"
+- 3 users classified themselves as a "Developer"
+- 2 users classified themselves as a "Power User"
 
 
 # Other Features We Need To Add
