@@ -1,12 +1,12 @@
 # Survey Results
-Here are the results of the survey posted on my site so far (10 entries)
+Here are the results of the survey posted on my site so far (11 entries)
 
 ## Feature Ranking
 
-- Custom Staff Member Fields (30 pts)
-- Single Staff Member Pages (26 pts)
-- Multiple Staff Loop Templates (23 pts)
-- Pre-defined Layout Options (21 pts)
+- Custom Staff Member Fields (33 pts)
+- Single Staff Member Pages (27 pts)
+- Multiple Staff Loop Templates (25 pts)
+- Pre-defined Layout Options (25 pts)
 
 ## User-Specified Features
 
