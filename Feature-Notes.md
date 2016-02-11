@@ -29,6 +29,7 @@ Most users who responded only have the plugin on one site.
 (based on support forum requests)
 
 - External CSS file support
+- Ability to export staff members and metadata (above and beyond the built in WP export feature).
 - Ability to specify image size (filter or shortcode attribute? or both?)
     - [see this support topic for code](https://wordpress.org/support/topic/use-thumbnail-rather-than-full-size-image?replies=2#post-7955495)
 - Convert Staff names from a single input field into First, Middle, Last, Suffix
