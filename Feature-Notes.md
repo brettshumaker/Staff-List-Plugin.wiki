@@ -3,13 +3,14 @@ Here are the results of the survey posted on my site so far (11 entries)
 
 ## Feature Ranking
 
-- Custom Staff Member Fields (33 pts)
-- Single Staff Member Pages (27 pts)
-- Multiple Staff Loop Templates (25 pts)
-- Pre-defined Layout Options (25 pts)
+- Custom Staff Member Fields (40 pts)
+- Single Staff Member Pages (34 pts)
+- Multiple Staff Loop Templates (29 pts)
+- Pre-defined Layout Options (27 pts)
 
 ## User-Specified Features
 
+- Alphabetical search of staff members
 - The ability to use a smaller version (100x100, 150x150, etc.) of the picture instead of the original size.
 - search filtering
 - I would really, really love to see a template for single staff members like the one for the loop.
